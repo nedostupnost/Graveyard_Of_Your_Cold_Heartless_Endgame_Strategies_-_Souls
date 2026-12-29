@@ -1,0 +1,17 @@
+{
+    "name": "Chess.Mechanics.Tests",
+    "rootNamespace": "",
+    "references": [
+        "GUID:ffa2b3a8373bee449bf893b232a6a55a",
+        "GUID:174f9136eed3e7245bbfe64dc7ff6527"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,59 @@
+Date : 2026-12-29 17:17:17
+Directory : c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls
+Total : 19 files,  1217 codes, 0 comments, 94 blanks, all 1311 lines
+
+Languages
++----------+------------+------------+------------+------------+------------+
+| language | files      | code       | comment    | blank      | total      |
++----------+------------+------------+------------+------------+------------+
+| JSON     |          8 |        784 |          0 |          2 |        786 |
+| C#       |         11 |        433 |          0 |         92 |        525 |
++----------+------------+------------+------------+------------+------------+
+
+Directories
++-------------------------------------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                                                                        | files      | code       | comment    | blank      | total      |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                                                                           |         19 |      1,217 |          0 |         94 |      1,311 |
+| Assets                                                                                                                                                      |         17 |        542 |          0 |         92 |        634 |
+| Assets\projectGOY                                                                                                                                           |         17 |        542 |          0 |         92 |        634 |
+| Assets\projectGOY\Scripts                                                                                                                                   |          9 |        236 |          0 |         41 |        277 |
+| Assets\projectGOY\Scripts\Core                                                                                                                              |          7 |        203 |          0 |         41 |        244 |
+| Assets\projectGOY\Scripts\Core (Files)                                                                                                                      |          1 |         14 |          0 |          0 |         14 |
+| Assets\projectGOY\Scripts\Core\Board                                                                                                                        |          1 |         53 |          0 |         12 |         65 |
+| Assets\projectGOY\Scripts\Core\Primitives                                                                                                                   |          5 |        136 |          0 |         29 |        165 |
+| Assets\projectGOY\Scripts\Mechanics                                                                                                                         |          1 |         16 |          0 |          0 |         16 |
+| Assets\projectGOY\Scripts\UnityBridge                                                                                                                       |          1 |         17 |          0 |          0 |         17 |
+| Assets\projectGOY\Tests                                                                                                                                     |          8 |        306 |          0 |         51 |        357 |
+| Assets\projectGOY\Tests (Files)                                                                                                                             |          1 |         23 |          0 |          0 |         23 |
+| Assets\projectGOY\Tests\EditMode                                                                                                                            |          7 |        283 |          0 |         51 |        334 |
+| Assets\projectGOY\Tests\EditMode\Core                                                                                                                       |          6 |        266 |          0 |         51 |        317 |
+| Assets\projectGOY\Tests\EditMode\Mechanics                                                                                                                  |          1 |         17 |          0 |          0 |         17 |
+| Packages                                                                                                                                                    |          2 |        675 |          0 |          2 |        677 |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-------------------------------------------------------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| filename                                                                                                                                                    | language | code       | comment    | blank      | total      |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Scripts\Core\Board\Board.cs                           | C#       |         53 |          0 |         12 |         65 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Scripts\Core\Chess.Core.asmdef                        | JSON     |         14 |          0 |          0 |         14 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Scripts\Core\Primitives\Move.cs                       | C#       |         40 |          0 |          9 |         49 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Scripts\Core\Primitives\Piece.cs                      | C#       |         34 |          0 |          8 |         42 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Scripts\Core\Primitives\PieceColor.cs                 | C#       |          8 |          0 |          1 |          9 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Scripts\Core\Primitives\PieceType.cs                  | C#       |         12 |          0 |          1 |         13 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Scripts\Core\Primitives\Square.cs                     | C#       |         42 |          0 |         10 |         52 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Scripts\Mechanics\Chess.Mechanics.asmdef              | JSON     |         16 |          0 |          0 |         16 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Scripts\UnityBridge\Chess.Bridge.asmdef               | JSON     |         17 |          0 |          0 |         17 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Tests\EditMode\Core\BoardTests.cs                     | C#       |         79 |          0 |         20 |         99 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Tests\EditMode\Core\Chess.Core.Tests.asmdef           | JSON     |         22 |          0 |          0 |         22 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Tests\EditMode\Core\MoveTests.cs                      | C#       |         47 |          0 |         10 |         57 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Tests\EditMode\Core\PieceEnumsTests.cs                | C#       |         22 |          0 |          2 |         24 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Tests\EditMode\Core\PieceTests.cs                     | C#       |         58 |          0 |         13 |         71 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Tests\EditMode\Core\SquareTests.cs                    | C#       |         38 |          0 |          6 |         44 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Tests\EditMode\Mechanics\Chess.Mechanics.Tests.asmdef | JSON     |         17 |          0 |          0 |         17 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Assets\projectGOY\Tests\Tests.asmdef                                    | JSON     |         23 |          0 |          0 |         23 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Packages\manifest.json                                                  | JSON     |         62 |          0 |          1 |         63 |
+| c:\Users\aishitekudasai\Graveyard_Of_Your_Cold_Heartless_Endgame_Strategies_-_Souls\Packages\packages-lock.json                                             | JSON     |        613 |          0 |          1 |        614 |
+| Total                                                                                                                                                       |          |      1,217 |          0 |         94 |      1,311 |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+

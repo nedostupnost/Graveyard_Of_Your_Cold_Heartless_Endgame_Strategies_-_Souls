@@ -1,0 +1,16 @@
+{
+    "name": "Chess.Mechanics",
+    "rootNamespace": "",
+    "references": [
+        "GUID:ffa2b3a8373bee449bf893b232a6a55a"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}
