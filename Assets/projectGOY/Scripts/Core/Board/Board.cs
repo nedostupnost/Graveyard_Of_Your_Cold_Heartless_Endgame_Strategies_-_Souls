@@ -67,5 +67,24 @@ namespace Chess.Core
             return true;
         }
 
+        public Board Clone()
+        {
+            var copy = new Board();
+            for (int file = 0; file < Size; file++)
+            {
+                for (int rank = 0; rank < Size; rank++)
+                {
+                    var square = new Square(file, rank);
+                    Piece? piece = GetPiece(square);
+                    if (piece.HasValue)
+                    {
+                        copy.SetPiece(square, piece.Value);
+                    }
+                }
+            }
+
+            return copy;
+        }
+
     }
 }
